@@ -1,70 +1,177 @@
-# Getting Started with Create React App
+# Student Task Manager
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive task management application built with **React.js** that helps students organize academic tasks, track priorities, manage deadlines, and monitor task completion. The application provides an intuitive interface for creating, updating, searching, filtering, and managing daily tasks while using browser local storage for persistent data.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Project Overview
 
-### `npm start`
+Managing multiple assignments, projects, and deadlines can be challenging for students. This application simplifies task management by allowing users to organize their work based on priority, due dates, and completion status through an easy-to-use interface.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The application automatically stores task data in the browser, ensuring that tasks remain available even after refreshing or reopening the application.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- ✅ Add new tasks
+- ✏️ Edit existing tasks
+- 🗑️ Delete tasks
+- ✔️ Mark tasks as completed or pending
+- 🔍 Search tasks by name
+- 📂 Filter tasks by status
+  - All Tasks
+  - Completed
+  - Pending
+- 🚩 Assign task priority
+  - High
+  - Medium
+  - Low
+- 📅 Set due dates for tasks
+- 💾 Persistent storage using Browser Local Storage
+- 📱 Responsive user interface
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Browser Local Storage
+- Git
+- GitHub
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+student-task-manager/
+│
+├── public/
+│
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   └── index.js
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Installation
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Clone the Repository
 
-## Learn More
+```bash
+git clone https://github.com/SuhaniNautiyal/student-task-manager-cloud.git
+cd student-task-manager-cloud
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Install Dependencies
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm install
+```
 
-### Code Splitting
+### Run the Application
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm start
+```
 
-### Analyzing the Bundle Size
+The application will run at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```
+http://localhost:3000
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Application Workflow
 
-### Advanced Configuration
+1. Create a task by entering its name.
+2. Select the task priority.
+3. Set an optional due date.
+4. Add the task to the task list.
+5. Search tasks using the search bar.
+6. Filter tasks based on completion status.
+7. Edit or delete existing tasks.
+8. Mark tasks as completed when finished.
+9. Task data is automatically saved in browser local storage.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## Key Functionalities
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Task Management
 
-### `npm run build` fails to minify
+- Create tasks
+- Update task details
+- Delete tasks
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Priority Tracking
+
+Tasks can be categorized as:
+
+- High
+- Medium
+- Low
+
+### Task Status
+
+Track whether tasks are:
+
+- Pending
+- Completed
+
+### Search & Filtering
+
+Users can quickly locate tasks using:
+
+- Task name search
+- Status filters
+
+### Persistent Storage
+
+All task information is stored using **Browser Local Storage**, allowing data to persist across browser sessions without requiring a backend database.
+
+---
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building responsive user interfaces using React.js
+- Managing application state with React Hooks
+- Using Local Storage for client-side data persistence
+- Implementing CRUD (Create, Read, Update, Delete) functionality
+- Working with conditional rendering and filtering
+- Developing reusable React components
+- Creating an intuitive task management workflow
+
+---
+
+## Future Enhancements
+
+- User authentication
+- Cloud database integration
+- Task categories
+- Calendar view
+- Notifications and reminders
+- Drag-and-drop task organization
+- Dark mode
+- Dashboard with productivity analytics
+
+---
+
+## Author
+
+**Suhani Nautiyal**
+
+GitHub: https://github.com/SuhaniNautiyal
